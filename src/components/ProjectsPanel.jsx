@@ -76,13 +76,17 @@ function Caption({ ghost = false, mark, project }) {
                 src={project.eventLogo.src}
               />
             )}
-            {project.award && (
-              <span className="projects-award">
-                <b>{project.award.place}</b>
-                <i aria-hidden="true" />
-                {project.award.name}
+            {project.awards?.map((award) => (
+              <span className="projects-award" key={award.place}>
+                <b>{award.place}</b>
+                {award.name && (
+                  <>
+                    <i aria-hidden="true" />
+                    {award.name}
+                  </>
+                )}
               </span>
-            )}
+            ))}
             <span className="projects-caption__year">{meta}</span>
           </span>
         </p>
