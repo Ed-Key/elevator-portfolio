@@ -43,7 +43,7 @@ const browser = await chromium.launch({ channel: 'chrome' })
   await page.waitForSelector('.projects-row', { timeout: 20000 })
   await page.waitForTimeout(2500)
   const rows = page.locator('.projects-row')
-  check('list shows 11 projects', (await rows.count()) === 11)
+  check('list shows 12 projects', (await rows.count()) === 12)
   check('rows carry no numbers', (await rows.allTextContents()).every((t) => !/^\s*\d/.test(t)))
   const videoState = () =>
     page.evaluate(() =>

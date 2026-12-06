@@ -258,6 +258,7 @@
 }
 
 .projects-mark__logo {
+  display: block;
   width: 72px;
   height: 72px;
   object-fit: contain;
