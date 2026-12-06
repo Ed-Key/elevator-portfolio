@@ -74,7 +74,6 @@ Pick from these when Ed asks what to work on next:
 
 - **README rewrite**: `README.md` is still the default Vite template even though the portfolio links directly to this repo.
 - **Lobby "Previously" strip**: Stax Labs is not in `COMPANIES` yet because Stax only has a gradient icon (`~/projects/stax/frontend/public/staxlogo-cropped.png`) that clashes with the monochrome wordmark row; adding it is Ed's design call.
-- **LinkedIn custom URL**: `CONTACT.linkedin` displays `linkedin.com/in/edward-kiboma` while linking to `edward-kiboma-697578245`. Fix is Ed claiming the custom slug on LinkedIn, not a code or resume edit.
 - **Project media and content polish**: `Hone`, `Potencia Tutor Chatbot`, and `Water Purification Sim` still lack stage media/posters; several projects still lack a concrete metric; optional call on renaming the `About` floor to `Experience`.
 - **3D hall dressing and perf**: Framed Tufts print (slot reserved in `HallArchitecture.jsx`), ceiling soffit with door downlights (strongest remaining focal upgrade), console table with ceramic vases, rug runner, cab interior polish, and a `PerformanceMonitor` tiering pass.
 - **Parked branch**: `door-gap-arrival` remains unmerged locally.
