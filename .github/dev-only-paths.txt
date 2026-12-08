@@ -17,3 +17,5 @@
 scripts/
 docs/
 .claude/
+AGENTS.md
+.agents/
