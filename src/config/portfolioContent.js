@@ -12,7 +12,7 @@ export const COMPANIES = [
 export const CONTACT = {
   email: 'EdKiboma@outlook.com',
   github: { label: 'github.com/Ed-Key', url: 'https://github.com/Ed-Key' },
-  linkedin: { label: 'linkedin.com/in/edward-kiboma', url: 'https://www.linkedin.com/in/edward-kiboma-697578245/' },
+  linkedin: { label: 'linkedin.com/in/edward-kiboma', url: 'https://www.linkedin.com/in/edward-kiboma/' },
   resume: { label: 'Resume', url: '/resume.pdf' },
 }
 
@@ -90,6 +90,19 @@ export const PROJECTS = [
       { label: 'Code', url: 'https://github.com/Ed-Key/cua/tree/ed/main' },
     ],
     media: { video: '/media/projects/cua-stage.mp4', poster: DEMO.poster },
+  },
+  {
+    id: 'voce',
+    name: 'Voce',
+    year: '2026',
+    tag: 'Dictation and call notes that never leave your Mac',
+    blurb: 'A free, open-source Wispr Flow alternative I forked from Handy. Hold a key and talk; it transcribes and tidies your words on your Mac, then pastes them (734\u00a0ms median vs. Wispr Flow’s 842\u00a0ms).',
+    tech: [TECH.rust, TECH.typescript, TECH.python],
+    links: [
+      { label: 'Download', url: 'https://github.com/Ed-Key/voce/releases/latest' },
+      { label: 'Code', url: 'https://github.com/Ed-Key/voce' },
+    ],
+    media: { video: '/media/projects/voce-stage.mp4', poster: '/media/projects/voce-poster.jpg', logo: '/media/projects/voce-icon.png' },
   },
   {
     id: 'showdown-copilot',
@@ -204,10 +217,10 @@ export const PROJECTS = [
 // projects light each glyph while staged; empty arrays stay etched, used
 // beyond what's on display.
 export const LANGUAGES = [
-  { name: 'TypeScript', slug: 'typescript', color: '#3178c6', projects: ['pageaura', 'showdown-copilot', 'daily-bread', 'kemuma-studio', 'hone'] },
+  { name: 'TypeScript', slug: 'typescript', color: '#3178c6', projects: ['pageaura', 'showdown-copilot', 'daily-bread', 'kemuma-studio', 'hone', 'voce'] },
   { name: 'JavaScript', slug: 'javascript', color: '#f7df1e', projects: ['trailblazer', 'keep-my-snap', 'ace'] },
-  { name: 'Python', slug: 'python', color: '#4b8bbe', projects: ['trailblazer', 'showdown-copilot', 'cua', 'potencia'] },
-  { name: 'Rust', slug: 'rust', color: '#ce6d35', projects: ['showdown-copilot', 'cua', 'hone'] },
+  { name: 'Python', slug: 'python', color: '#4b8bbe', projects: ['trailblazer', 'showdown-copilot', 'cua', 'potencia', 'voce'] },
+  { name: 'Rust', slug: 'rust', color: '#ce6d35', projects: ['showdown-copilot', 'cua', 'hone', 'voce'] },
   { name: 'Java', slug: 'openjdk', color: '#f89820', projects: [] },
   { name: 'C', slug: 'c', color: '#a8b9cc', projects: [] },
   { name: 'C++', slug: 'cplusplus', color: '#659ad2', projects: [] },
